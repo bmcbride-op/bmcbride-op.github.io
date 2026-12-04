@@ -187,3 +187,5 @@ As ridiculous as the whole thing was, and as much as it pissed me off at the tim
 Nobody wrote that story for me. Nobody programmed it into the game for me to experience. It was just something that happened one weekend in 2002 because a bunch of people were living their own little lives inside Britannia.
 
 And that's what I miss about Ultima Online.
+
+__brandon_
