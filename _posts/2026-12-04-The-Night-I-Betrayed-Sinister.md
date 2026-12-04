@@ -1,26 +1,26 @@
 ---
 layout: default
 title: "The Night I Betrayed Sinister"
-date: "2026-12-04T07:54:40-06:00"
+date: "2026-12-04T13:49:31-06:00"
 ---
 
-*Ultima Online: Imagination, circa 2002*
+*Ultima Online: Imagine Nation, circa 2002*
 
-I want to say it was sometime in 2002. My brother and I were pretty heavily invested in an Ultima Online free shard called Imagination. I was probably entering my senior year of high school, and outside of playing Soldier of Fortune II with my brother, most of my evenings were spent in Britannia.
+I want to say it was sometime in 2002. My brother and I were pretty heavily invested in an Ultima Online free shard called Imagine Nation. I was probably entering my senior year of high school, and outside of playing Soldier of Fortune II with my brother, most of my evenings were spent in Britannia.
 
-Imagination was an interesting shard because you actually had to submit a roleplaying story to be accepted into it. I was never much of a roleplayer, but I remember seeing the shard on the Ultima Online Top 200 websites and thinking how cool it looked. There was also something neat about having to be accepted into a community before you could play. I just wanted to play UO.
+Imagine Nation was an interesting shard because you actually had to submit a roleplaying story to be accepted into it. I was never much of a roleplayer, but I remember seeing the shard on the Ultima Online Top 200 websites and thinking how cool it looked. There was also something neat about having to be accepted into a community before you could play. I just wanted to play UO.
 
 Little did I know that I'd eventually find myself permanently imprisoned on that very shard, attempting to bribe a game master with actual money. But we'll get to that.
 
 ## Dwellers of Darkness
 
-After spending several months on Imagination, I joined a guild called Children of Darkness (CoD), which was essentially an introductory guild where you worked your way up into Dwellers of Darkness.
+After spending several months on Imagine Nation, I joined a guild called Children of Darkness (CoD), which was essentially an introductory guild where you worked your way up into Dwellers of Darkness.
 
 Our guildmaster was a guy named Daedalus, who I remember being a really cool guy. Interestingly enough, it wasn't until many years later that I realized a lot of the guys I was playing with were Turkish. I remember having conversations with some of my guildmates who told me they'd never played official Ultima Online, which absolutely blew my mind at the time.
 
-I also remember having two weapons that were unique to Imagination, Heaven's Fury and Hell's Halberd. Someone in the guild had crafted them for me, and they were some of the deadliest weapons on the shard. You didn't even need to be a Grandmaster in your weapon skill to do some pretty devastating damage with them.
+I also remember having two weapons that were unique to Imagine Nation, Heaven's Fury and Hell's Halberd. Someone in the guild had crafted them for me, and they were some of the deadliest weapons on the shard. You didn't even need to be a Grandmaster in your weapon skill to do some pretty devastating damage with them.
 
-We had a guild castle just south of Trinsic, in a large open field near where the jungle began. Some of my fondest memories of Imagination were simply standing outside that castle with my guildmates, shooting the shit. We didn't necessarily have anything to do, and we didn't really need anything to do. It was our home, and those were our friends.
+We had a guild castle just south of Trinsic, in a large open field near where the jungle began. Some of my fondest memories of Imagine Nation were simply standing outside that castle with my guildmates, shooting the shit. We didn't necessarily have anything to do, and we didn't really need anything to do. It was our home, and those were our friends.
 
 Unfortunately, we also had enemies, and one guild in particular was becoming a royal pain in the ass.
 
@@ -46,7 +46,7 @@ I had this whole fabricated story about how we'd had a falling out and how I dis
 
 Eventually, he introduced me to their guildmaster.
 
-For the next week or week and a half, almost every evening I spent on Imagination was spent with members of Sinister. We'd go on treasure hunts, venture into dungeons and probably do a little PKing on the side. I had to make sure I wasn't making it too obvious that I wanted to get into their guild, so I spent most of my time just getting to know them.
+For the next week or week and a half, almost every evening I spent on Imagine Nation was spent with members of Sinister. We'd go on treasure hunts, venture into dungeons and probably do a little PKing on the side. I had to make sure I wasn't making it too obvious that I wanted to get into their guild, so I spent most of my time just getting to know them.
 
 The funny thing is, despite these guys being part of a rival guild, I actually started to like some of them. After spending hours hunting together, talking and getting to know them, I realized they weren't all that different from the guys in Dwellers of Darkness. Behind those characters that I'd grown accustomed to seeing as enemies were people who were probably sitting in their bedrooms late at night, enjoying the same game for the same reasons I was.
 
@@ -68,7 +68,7 @@ I don't remember exactly where their tower was located, although I remember spen
 
 Sinister was somewhat of a roleplaying guild, so there was a whole initiation process I had to go through before officially becoming a member. After spending the better part of a week trying to earn their trust, I had finally accomplished what I had set out to do.
 
-Once I was accepted into the guild, they started showing me around the tower. We worked our way from the bottom floor up, and they explained where they kept things, where they gathered and what certain areas of the tower were used for. I remember seeing some pretty impressive weapons and rare items throughout the tower, some of which I had never seen before on Imagination.
+Once I was accepted into the guild, they started showing me around the tower. We worked our way from the bottom floor up, and they explained where they kept things, where they gathered and what certain areas of the tower were used for. I remember seeing some pretty impressive weapons and rare items throughout the tower, some of which I had never seen before on Imagine Nation.
 
 Now, despite having grown to like some of these guys over the past week, there was still a little bit of vengeance boiling underneath all of this. I hadn't forgotten the countless nights they'd gated outside our castle and wiped us out. And as they were walking me through their tower, showing me all of their possessions, I couldn't help but think about how much some of this stuff was worth.
 
@@ -120,15 +120,15 @@ But hey, I was a kid.
 
 I remember logging off for the night and getting ready for bed, still trying to wrap my head around what I had just pulled off. A week earlier, I was standing outside our guild castle getting my ass handed to me by these guys, and now nearly everything of value in their tower was sitting in my bank box at Trinsic.
 
-I wanted so badly to tell my brother what had happened, but it was the middle of the night and he was already asleep. Considering how much time the two of us spent playing Ultima Online and talking about the things that happened on Imagination, I couldn't wait to tell him about this one.
+I wanted so badly to tell my brother what had happened, but it was the middle of the night and he was already asleep. Considering how much time the two of us spent playing Ultima Online and talking about the things that happened on Imagine Nation, I couldn't wait to tell him about this one.
 
 I remember waking up the following morning with the whole thing still fresh in my mind. I was pretty excited to get back on and look through everything I had taken the night before. For whatever reason, I wasn't able to get on right away. I probably had some other things going on that day, but I remember thinking about it throughout the day and looking forward to getting back into Britannia.
 
-Little did I know that while I was going about my day, quite a bit was happening on Imagination in my absence.
+Little did I know that while I was going about my day, quite a bit was happening on Imagine Nation in my absence.
 
 ## The Jail Cell
 
-When I finally got back on Imagination, I was expecting to find myself where I normally logged in and eventually make my way over to the Trinsic bank to look through all my newly acquired possessions.
+When I finally got back on Imagine Nation, I was expecting to find myself where I normally logged in and eventually make my way over to the Trinsic bank to look through all my newly acquired possessions.
 
 Instead, I found myself standing in a jail cell.
 
@@ -152,25 +152,25 @@ Unfortunately, I had picked the wrong guild to rob.
 
 ## Attempting to Bribe a Game Master
 
-I spent quite a bit of time logging into Imagination, sitting in that jail cell and paging the administrator. I remember practically pleading with him to let me back into the game, explaining over and over again that everything I had done was accomplished through the mechanics of Ultima Online.
+I spent quite a bit of time logging into Imagine Nation, sitting in that jail cell and paging the administrator. I remember practically pleading with him to let me back into the game, explaining over and over again that everything I had done was accomplished through the mechanics of Ultima Online.
 
 It didn't matter.
 
 Now, this is where the story gets particularly ridiculous.
 
-I wanted to play Imagination again so badly that I actually went out, got a money order with real money and mailed it to the administrator in an attempt to get myself released from jail.
+I wanted to play Imagine Nation again so badly that I actually went out, got a money order with real money and mailed it to the administrator in an attempt to get myself released from jail.
 
 I don't remember how much money I sent him, but I do remember his response. It was essentially something along the lines of thanking me for the money and telling me that I was still banned.
 
 Are you kidding me?
 
-So not only had I lost my character, my possessions and my ability to play on Imagination, but I was now out actual money because I'd attempted to bribe my way out of a virtual jail cell.
+So not only had I lost my character, my possessions and my ability to play on Imagine Nation, but I was now out actual money because I'd attempted to bribe my way out of a virtual jail cell.
 
 My God, what a game.
 
 ## Looking Back
 
-Imagination eventually shut down, and somewhere along the way, all of those characters, guild castles, towers and rare items ceased to exist.
+Imagine Nation eventually shut down, and somewhere along the way, all of those characters, guild castles, towers and rare items ceased to exist.
 
 Yet here I am, more than twenty years later, still remembering the location of our guild castle, the name of our guildmaster, those rare steeds sitting on the tables and the feeling of standing alone in that tower in the middle of the night with that peaceful Ultima Online music playing in the background.
 
