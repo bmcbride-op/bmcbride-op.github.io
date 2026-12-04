@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "The Night I Betrayed Sinister"
-date: "2026-12-03T19:29:30-06:00"
+date: "2026-12-04T07:54:40-06:00"
 ---
 
 *Ultima Online: Imagination, circa 2002*
