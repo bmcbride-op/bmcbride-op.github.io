@@ -28,7 +28,7 @@ Sinister.
 
 ## The War with Sinister
 
-I remember standing outside our guild castle with some of the guys when a moongate would suddenly appear and fifteen or twenty members of Sinister (SIN) would come pouring out of it. Within seconds, we'd all be scrambling around trying to defend ourselves.
+I remember standing outside our guild castle with some of the guys when a moongate would suddenly appear and fifteen or twenty members of Sinister (S1N) would come pouring out of it. Within seconds, we'd all be scrambling around trying to defend ourselves.
 
 This went on for quite some time, and eventually I got to the point where I wanted to understand how these guys operated. How did they organize their attacks? When did they decide to attack us? What exactly went on within that guild?
 
@@ -42,7 +42,7 @@ So I left the guild.
 
 I don't remember exactly how I came across the first member of Sinister, but I remember him recognizing my character, Silver, and asking why I was no longer in Dwellers of Darkness.
 
-I had this whole fabricated story about how we'd had a falling out and how I disagreed with some of the things being said about Sinister. I basically made it seem like I'd grown tired of Dwellers of Darkness and didn't necessarily agree with their reasons for having issues with SIN.
+I had this whole fabricated story about how we'd had a falling out and how I disagreed with some of the things being said about Sinister. I basically made it seem like I'd grown tired of Dwellers of Darkness and didn't necessarily agree with their reasons for having issues with S1N.
 
 Eventually, he introduced me to their guildmaster.
 
